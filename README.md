@@ -9,8 +9,8 @@ Notebook ini merupakan analisis end-to-end terhadap dataset Superstore Sales yan
 4. Machine Learning Prediction — prediksi profit menggunakan model ML
 
 🗂️ Dataset
-Sumber: Kaggle — Superstore Sales Dataset
-Baris: ~10.000 transaksi
-Kolom: 21 fitur (Order Date, Sales, Profit, Category, Region, dll.)
+- Sumber: Kaggle — Superstore Sales Dataset
+- Baris: ~10.000 transaksi
+- Kolom: 21 fitur (Order Date, Sales, Profit, Category, Region, dll.)
 
 Dibuat oleh: [Syawal_Maulana_A] | [2026]
